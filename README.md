@@ -1,2 +1,3 @@
 # SQL.Practice
-This contains a project I am currently working on NOTFLIX EDA
+This contains a project I am currently working on -NOTFLIX EDA
+ 
